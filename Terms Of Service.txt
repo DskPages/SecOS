@@ -1,0 +1,17 @@
+TERMOS DE SERVIÇO
+1. Aceitação dos Termos
+Ao acessar ou utilizar o [Nome da Plataforma/Projeto], você concorda em cumprir e estar vinculado a estes Termos de Serviço. Caso não concorde com qualquer parte destes termos, você não deve utilizar o serviço.
+2. Uso Permitido e Restrições
+O usuário se compromete a utilizar o serviço de forma ética, legal e em conformidade com a legislação aplicável. É expressamente proibido:
+Utilizar a plataforma para qualquer finalidade ilícita, fraudulenta ou não autorizada.
+Tentar burlar mecanismos de segurança, introduzir códigos maliciosos ou comprometer a integridade do sistema.
+Realizar engenharia reversa, descompilação ou cópia do código-fonte, exceto quando explicitamente permitido por licença de código aberto aplicável.
+Sobrecarregar a infraestrutura do serviço através de ataques de negação de serviço (DoS/DDoS) ou varreduras automatizadas não autorizadas.
+3. Propriedade Intelectual
+Todo o conteúdo, código-fonte, marcas e elementos visuais associados ao [Nome da Plataforma/Projeto] são de propriedade de [Nome da Empresa/Desenvolvedor] ou licenciados para o mesmo, protegidos pelas leis de direitos autorais e propriedade intelectual.
+4. Isenção de Garantias
+O serviço é fornecido "como está" (as is) e "conforme disponível", sem garantias de qualquer tipo, expressas ou implícitas. Não garantimos que o sistema operará de forma ininterrupta, livre de erros, falhas de segurança ou vulnerabilidades. O usuário assume total responsabilidade pelo uso do serviço e pela proteção de seus próprios dados e ambiente.
+5. Limitação de Responsabilidade
+Em nenhuma hipótese os criadores, mantenedores ou afiliados do [Nome da Plataforma/Projeto] serão responsáveis por danos diretos, indiretos, incidentais, especiais ou consequentes (incluindo perda de dados, lucros cessantes ou interrupção de negócios) decorrentes do uso ou da impossibilidade de uso desta plataforma.
+6. Modificações nos Termos
+Reservamo-nos o direito de alterar estes Termos de Serviço a qualquer momento. Alterações significativas entrarão em vigor a partir da data de publicação do texto atualizado na plataforma. O uso continuado do serviço após tais modificações constitui sua aceitação tácita dos novos termos.
